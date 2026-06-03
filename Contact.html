@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1 id="page de contact">Page de contact</h1>
+    </header>
+    <hr>
+    <main>
+    <!-- partie question et reservation -->
+    <section>
+        <h2>Reservation</h2>
+        <form action="#" method="post">
+            <label for="nom">Votre nom :</label>
+            <input type="text" id="nom" required ><br><br>
+            <label for="prenom">Votre prenom :</label>
+            <input type="text" id="prenom" required ><br><br>
+            <label for="email">email</label>
+            <input type="email" id="email" placeholder="cristophecolombe241@gamil.com" required ><br><br>
+            <label for="telephone">tel :</label>
+            <input type="telephone" id="telephone" placeholder="+221 77 000 00 00" required ><br><br>
+            <label for="date">date de reservation :</label>
+            <input type="date" id="date" name="date" required ><br>
+        </form>
+        <hr>
+        <!-- création d'un liste de choix -->
+         <h3>Choisissez votre numero de table</h3>
+<select name="table" id="table">
+    <option value="">-- choisir--</option>
+    <option value="1">--table n:1--</option>
+    <option value="2">--table n:2--</option>
+    <option value="3">--table n:3--</option>
+    <option value="4">--table n:4--</option>
+    <option value="5">--table n:5--</option>
+    <option value="6">--table n:6--</option>
+</select><br><br>
+    <form action="#" method="post">
+        <label for="message">vos question :</label>
+        <textarea name="message" id="message" rows="5" placeholder="posez ici vos question"></textarea>
+    </form><br>
+    <button type="submit">Envoyer</button>
+    <button type="reset">Effacer</button>
+
+    </section>
+    </main>
+    <hr>
+    <footer>
+        <p>pour vos reservation special contacter le 77 314 67 33.
+            <a href="le fiasco.html">retour au fiasco-menue</a>
+        </p>
+    </footer>
+
+</body>
+</html>
